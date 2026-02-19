@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.header{
+    height: 55px;
+    width: 100%;
+    background-color: rgb(34, 14, 14);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55%;
+}
+
+.navigation{
+    height: 45px;
+    width: 100%;
+    background-color: rgb(69, 67, 67);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18%;
+}
+
+.banner{
+    height: 350px;
+    width: 100%;
+}
+
+.mainSection{
+    height: 400px;
+    width: 100%;
+    background-color: rgb(221, 212, 220);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid red;
+    gap: 2%;
+}
+
+
+.footer{
+    height: 200px;
+    width: 100%;
+    background-color: rgb(17, 9, 19);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+
+.left{
+    height: 55px;
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.right{
+    height: 55px;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.btn{
+    padding: 10px;
+    height: 40px;
+}
+
+.link{
+    color: white;
+    text-decoration: none;
+}
+
+.logo{
+    height: 40px;
+}
+
+.box{
+    height: 150px;
+    width: 30%;
+    border: 2px solid red;
+}
+
+.footerLink{
+    color: white;
+    text-decoration: none;
+
+}
+
+.container{
+    display: flex;
+    border: 2px solid red;
+}
+
+.mainpage{
+    border: 2px solid red;
+    width: 30%;
+    height: 70%;
+}
+
+/* css for login page */
+
+#loginForm{
+    border: 5px solid burlywood;
+    width: 25%;
+    margin: 200px auto;
+    background-color: gray;
+}
+
+
+
+#registerForm{
+    border: 5px solid burlywood;
+    width: 25%;
+    margin: 200px auto;
+    background-color: gray;
+}
